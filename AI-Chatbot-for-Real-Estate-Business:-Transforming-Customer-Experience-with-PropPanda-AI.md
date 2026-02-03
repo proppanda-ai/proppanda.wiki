@@ -1,6 +1,6 @@
 The real estate industry has always been built on relationships — understanding clients’ needs, showcasing properties that match their dreams, and closing deals with trust and transparency. But in an era where digital expectations are skyrocketing, traditional communication channels like phone calls, emails, and in-office visits simply aren’t enough. Real estate customers today want fast, personalized responses 24/7 — and that’s where AI chatbots emerge as game-changers.
 
-At the forefront of this transformation is PropPanda AI, an advanced AI chatbot solution designed specifically for the real estate sector. Powered by cutting-edge language models and intelligent automation, PropPanda AI redefines how real estate companies interact with prospects, engage leads, and streamline operations. **[AI Chatbot for Real Estate Business](https://www.proppanda.ai/)**? In this article, we explore:
+At the forefront of this transformation is PropPanda AI, an advanced AI chatbot solution designed specifically for the real estate sector. Powered by cutting-edge language models and intelligent automation, PropPanda AI redefines how real estate companies interact with prospects, engage leads, and streamline operations. **[AI Chatbot for Real Estate Business](https://www.proppanda.ai/ai-for-real-estate-leads-assistant)**? In this article, we explore:
 
 Why AI chatbots matter in real estate,
 
